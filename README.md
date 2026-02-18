@@ -85,6 +85,6 @@ Basic session usage
 
 Clean form processing structure
 
-👤 Author
+Author
 
 Stefan Cirkovic
